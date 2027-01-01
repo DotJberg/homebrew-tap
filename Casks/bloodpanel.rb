@@ -1,6 +1,6 @@
 cask "bloodpanel" do
-  version "0.1.0"
-  sha256 "7315d476ab453476ae175071bd4b978edc079cac67780ac3d91db14b1d3d9175"
+  version "0.2.0"
+  sha256 "97bbe16cdc1b695a2985ad73ef99c97314e0aaa53bb94476aeb21e28ee67a619"
 
   url "https://github.com/DotJberg/bloodpanel/releases/download/v#{version}/BloodPanel-macos-arm64.dmg",
       verified: "github.com/DotJberg/bloodpanel/"
@@ -13,6 +13,7 @@ cask "bloodpanel" do
 
   app "BloodPanel.app"
   binary "#{appdir}/BloodPanel.app/Contents/MacOS/bloodpanel"
+  binary "#{appdir}/BloodPanel.app/Contents/MacOS/bloodpanel", target: "bp"
 
   zap trash: "~/Library/Application Support/BloodPanel"
 end
