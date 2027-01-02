@@ -1,6 +1,6 @@
 cask "bloodpanel" do
-  version "0.2.1"
-  sha256 "cb1676098ceb74b3b4cbf05a404146e574938cbe8f166831eb7b5be4812709a4"
+  version "0.2.2"
+  sha256 "37df10befc9e11b354b8dc21e82aefe4144ab12e3e5afcf1c5bdcf9991171cc9"
 
   url "https://github.com/DotJberg/bloodpanel/releases/download/v#{version}/BloodPanel-macos-arm64.dmg",
       verified: "github.com/DotJberg/bloodpanel/"
